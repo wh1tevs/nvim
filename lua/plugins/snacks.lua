@@ -65,6 +65,14 @@ return {
 					},
 				},
 			},
+			styles = {
+				notification = {
+					border = border,
+				},
+				notification_history = {
+					border = border,
+				},
+			},
 		},
 	},
 }
